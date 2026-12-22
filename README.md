@@ -1,3 +1,15 @@
+# Herdr App for Ubuntu 20.04 LTS (x86_64)
+
+**社区适配版 · Community build** — Herdr App 0.1.21, tested on Ubuntu 20.04.6 LTS with glibc 2.31 and Herdr Core 0.1.23.
+
+[下载 Ubuntu 20.04 版本 / Download](https://github.com/lyj090/herdr-app-ubuntu20/releases/latest) · [安装、校验与构建 / Instructions](ubuntu20/README.md) · [Upstream v0.1.21](https://github.com/herdrdev/herdr-app/tree/v0.1.21)
+
+This fork adds Ubuntu 20.04 packaging and documentation. The original application code is unchanged. The upstream installer below downloads a build requiring newer glibc. Ubuntu 20.04 用户请使用上方下载链接。
+
+---
+
+## Upstream README (original instructions)
+
 # Herdr
 
 Herdr is a desktop app for terminals and coding agents. Keep work in spaces, see which agents need you, and leave terminals running when you close the window.
