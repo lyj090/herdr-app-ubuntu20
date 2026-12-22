@@ -41,4 +41,5 @@ fi
 [[ $("$ZIG" version) == 0.16.0 ]]
 export CARGO_PROFILE_RELEASE_OPT_LEVEL=2 CARGO_PROFILE_RELEASE_CODEGEN_UNITS=32
 export RUSTFLAGS="--remap-path-prefix=$HOME=/build/home --remap-path-prefix=$PWD=/build/herdr-app"
+export CFLAGS="${CFLAGS:-} -ffile-prefix-map=$PWD=/build/herdr-app -ffile-prefix-map=$HOME=/build/home"
 cargo build --release --locked -j "${JOBS:-8}"

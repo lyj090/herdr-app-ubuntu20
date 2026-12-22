@@ -4,7 +4,7 @@ Community build for **Ubuntu 20.04 x86_64**. Based on [herdrdev/herdr-app v0.1.2
 
 ## 支持范围
 
-在 Ubuntu 20.04.6 LTS、x86_64、glibc 2.31、X11 和 Herdr Core 0.1.23 上实测窗口渲染、Core 连接及终端输出。未验证 ARM、Wayland 或其他系统版本。上游 0.1.21 的 Linux x86_64 预编译包需要 GLIBC_2.35，本包在 Ubuntu 20.04 本机编译，无需升级系统 glibc。
+在 Ubuntu 20.04.6 LTS、x86_64、glibc 2.31、X11 和 Herdr Core 0.1.23 上实测窗口渲染、Core 连接及终端输出。需要支持 GPU 渲染的桌面环境。本机 Xvfb 虚拟显示测试无法初始化图形后端。未验证 ARM、Wayland 或其他系统版本。上游 0.1.21 的 Linux x86_64 预编译包需要 GLIBC_2.35，本包在 Ubuntu 20.04 本机编译，无需升级系统 glibc。
 
 ## 下载和使用 / Install
 
