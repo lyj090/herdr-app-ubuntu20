@@ -16,6 +16,14 @@ use std::path::PathBuf;
 use std::sync::Arc;
 
 const ICON: &[u8] = include_bytes!("../assets/icons/herdr-ui-icon-clean.png");
+
+// Ubuntu 20.04 fork: supply an X11 window icon even without a desktop entry.
+#[cfg(target_os = "linux")]
+pub(crate) fn window_icon() -> Option<Arc<::image::RgbaImage>> {
+    let icon = ::image::load_from_memory_with_format(ICON, ::image::ImageFormat::Png).ok()?;
+    Some(Arc::new(icon.thumbnail(128, 128).into_rgba8()))
+}
+
 #[cfg(not(windows))]
 const APP_INSTALL: &str = "curl -fsSL https://releases.herdr.dev/app/install.sh | sh";
 #[cfg(windows)]
@@ -79,6 +87,8 @@ pub fn open(need: Need, requests: async_channel::Receiver<Request>, cx: &mut App
         window_bounds: Some(WindowBounds::Windowed(Bounds::centered(None, size(px(620.0), px(460.0)), cx))),
         titlebar: Some(TitlebarOptions { title: Some("Herdr".into()), ..Default::default() }),
         app_id: Some("herdr-app".into()),
+        #[cfg(target_os = "linux")]
+        icon: window_icon(),
         ..Default::default()
     };
     let icon = Arc::new(Image::from_bytes(ImageFormat::Png, ICON.to_vec()));

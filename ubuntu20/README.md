@@ -1,6 +1,6 @@
 # Herdr App 0.1.21 for Ubuntu 20.04 LTS
 
-Community build for **Ubuntu 20.04 x86_64**. Based on [herdrdev/herdr-app v0.1.21](https://github.com/herdrdev/herdr-app/tree/v0.1.21) at `4e6c8b3b3a146925aeae9069d4c06d328c2c44a1`. This fork adds documentation and build/packaging scripts. The application code is unchanged. Apache-2.0 and third-party notices are included.
+Community build for **Ubuntu 20.04 x86_64**. Based on [herdrdev/herdr-app v0.1.21](https://github.com/herdrdev/herdr-app/tree/v0.1.21) at `4e6c8b3b3a146925aeae9069d4c06d328c2c44a1`. This fork adds X11 window icons, desktop integration and build scripts. Apache-2.0 and third-party notices are included.
 
 ## 支持范围
 
@@ -18,6 +18,10 @@ tar -xzf herdr-app-0.1.21-ubuntu20.04-x86_64.tar.gz &&
 cd herdr-app-0.1.21-ubuntu20.04-x86_64 &&
 ./herdr-app
 ```
+
+在解压目录执行 `./install.sh` 可安装到当前用户的应用菜单，并为 Ubuntu Dock 和 Alt+Tab 设置图标。脚本会备份已有文件。已打开的窗口请在方便时重新启动。
+
+Run `./install.sh` in the extracted folder for a per-user desktop entry and PNG icon. Existing files are backed up before replacement.
 
 使用 `./herdr-app --version` 查看版本，窗口打开后可用 `./herdr-app status` 检查错误。本包沿用上游用户配置。源码构建版关闭自动更新，请手动下载新版本。上游通用安装脚本会下载不同的二进制文件。
 

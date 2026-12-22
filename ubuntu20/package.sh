@@ -14,7 +14,7 @@ mkdir -p dist
 work=$(mktemp -d)
 trap 'rm -r -- "$work"' EXIT
 mkdir "$work/$name"
-install -m755 "$bin" "$work/$name/"
-install -m644 LICENSE THIRD-PARTY-NOTICES ubuntu20/README.md assets/icons/herdr-ui-icon-clean.svg "$work/$name/"
+install -m755 ubuntu20/install.sh "$bin" "$work/$name/"
+install -m644 LICENSE THIRD-PARTY-NOTICES ubuntu20/README.md assets/icons/herdr-ui-icon-clean.png "$work/$name/"
 tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner -C "$work" -czf "dist/$name.tar.gz" "$name"
 (cd dist && sha256sum "$name.tar.gz" > SHA256SUMS)

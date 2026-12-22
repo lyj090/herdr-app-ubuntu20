@@ -4,7 +4,7 @@
 
 [下载 Ubuntu 20.04 版本 / Download](https://github.com/lyj090/herdr-app-ubuntu20/releases/latest) · [安装、校验与构建 / Instructions](ubuntu20/README.md) · [Upstream v0.1.21](https://github.com/herdrdev/herdr-app/tree/v0.1.21)
 
-This fork adds Ubuntu 20.04 packaging and documentation. The original application code is unchanged. The upstream installer below downloads a build requiring newer glibc. Ubuntu 20.04 用户请使用上方下载链接。
+This fork adds Ubuntu 20.04 packaging, a desktop installer and embedded X11 window icons. The upstream installer below downloads a build requiring newer glibc. Ubuntu 20.04 用户请使用上方下载链接。
 
 ---
 
